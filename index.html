@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ролики к сайтам – студия «Мастер»</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;600&family=Yeseva+One&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0F3B33;--card:#14493F;--gold:#E8B93A;--cream:#F4ECD8;--soft:#BFD2C8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--cream);font:400 17px/1.6 "Golos Text",system-ui,sans-serif;-webkit-user-select:none;user-select:none}
+.wrap{width:min(1180px,100% - 40px);margin-inline:auto}
+header{padding:56px 0 28px}
+h1{font:400 clamp(36px,4.4vw,60px)/1.05 "Yeseva One",serif;color:var(--gold)}
+header p{color:var(--soft);margin-top:12px;max-width:60ch}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;padding-bottom:40px}
+.item{background:var(--card);border-radius:22px;padding:14px;display:flex;flex-direction:column}
+video{width:100%;aspect-ratio:9/16;border-radius:14px;background:#000;display:block}
+.item h2{font:400 22px/1.2 "Yeseva One",serif;margin-top:14px}
+.item p{font-size:14.5px;color:var(--soft);margin-top:2px}
+.item a{margin-top:10px;color:var(--gold);font-weight:600;font-size:15px}
+footer{padding:28px 0 48px;border-top:1px solid rgba(232,185,58,.25);font-size:15px;color:var(--soft)}
+footer a{color:var(--gold)}
+@media (max-width:1000px){.grid{grid-template-columns:repeat(2,1fr)}}
+@media (max-width:560px){.grid{grid-template-columns:1fr}header{padding:40px 0 20px}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <h1>Ролики к сайтам</h1>
+  <p>Короткие вертикальные ролики по готовым сайтам студии «Мастер» – их отправляют владельцу бизнеса в мессенджер вместе со ссылкой на сайт.</p>
+</header>
+<main class="wrap grid">
+  <figure class="item"><video src="assets/vetka-krasnodar.mp4" controls preload="metadata" playsinline></video><h2>Ветка</h2><p>Цветочная мастерская, Краснодар</p><a href="https://vetka-krasnodar.vercel.app">Смотреть сайт</a></figure>
+  <figure class="item"><video src="assets/vetka-saratov.mp4" controls preload="metadata" playsinline></video><h2>Ветка</h2><p>Цветочная лавка, Саратов</p><a href="https://irinamaster.com/vetka-flowers">Смотреть сайт</a></figure>
+  <figure class="item"><video src="assets/pole.mp4" controls preload="metadata" playsinline></video><h2>ПОЛЕ</h2><p>Магазин цветов и авторских букетов</p><a href="https://pole-flowers.vercel.app">Смотреть сайт</a></figure>
+  <figure class="item"><video src="assets/flower-lab.mp4" controls preload="metadata" playsinline></video><h2>Flower Lab</h2><p>Цветочная мастерская, Саратов</p><a href="https://flower-lab-saratov.vercel.app">Смотреть сайт</a></figure>
+</main>
+<footer class="wrap"><a href="https://irinamaster.com/">← Вернуться на главную</a></footer>
+<script>
+['contextmenu','dragstart'].forEach(e=>document.addEventListener(e,ev=>ev.preventDefault()));
+// играет только один ролик
+document.querySelectorAll('video').forEach(v=>v.addEventListener('play',()=>document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())));
+</script>
+</body>
+</html>
